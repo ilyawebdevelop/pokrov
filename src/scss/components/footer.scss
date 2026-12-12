@@ -1,0 +1,29 @@
+// Footer
+.footer {
+  background-color: #060606;
+
+  &T {
+    padding-top: 30px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  &B {
+    padding-top: 37px;
+    padding-bottom: 70px;
+  }
+  &Address {
+    color: #fff;
+    
+    ul {
+      display: flex;
+      flex-direction: column;
+      row-gap: 10px;
+    }
+  }
+}
+.footerDevelop{
+  &:hover {
+    opacity: .85;
+  }
+}

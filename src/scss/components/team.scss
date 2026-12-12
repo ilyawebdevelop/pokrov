@@ -1,0 +1,36 @@
+.team {
+  padding-top: 250px;
+
+  &Card {
+    &Image {
+      margin-bottom: 24px;
+      display: flex;
+      &:hover {
+        opacity: .9;
+      }
+
+      img {
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+      }
+    }
+
+    &Title {
+      font-weight: 500;
+      font-size: 22px;
+      line-height: 110%;
+      margin-bottom: 12px;
+      display: flex;
+      &:hover {
+        color: var(--green);
+      }
+    }
+
+    &Descr {
+      font-size: 14px;
+      line-height: 110%;
+      color: rgba(6, 6, 6, 0.5);
+    }
+  }
+}

@@ -1,0 +1,62 @@
+// Header
+.header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding-top: 14px;
+  z-index: 1;
+
+  &T {
+    margin-bottom: 45px;
+  }
+
+  &B {
+    &W {
+      display: flex;
+      column-gap: 30px;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    &L {
+      display: flex;
+      align-items: center;
+      column-gap: 20px;
+    }
+    &R {
+      display: flex;
+      column-gap: 40px;
+    }
+  }
+
+  &Nav {
+    &>ul {
+      display: flex;
+      column-gap: 35px;
+
+      &>li {
+        &>a {
+          font-weight: 600;
+          font-size: 15px;
+          text-transform: uppercase;
+          color: rgba($color: #fff, $alpha: .5);
+
+          &:hover {
+            color: #fff;
+          }
+        }
+      }
+    }
+  }
+
+  &Phone {
+    font-weight: 600;
+    font-size: 15px;
+    text-transform: uppercase;
+    color: #fff;
+    &:hover {
+      color: rgba($color: #fff, $alpha: .5);
+    }
+  }
+}

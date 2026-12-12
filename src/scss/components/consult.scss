@@ -1,0 +1,93 @@
+.consult {
+  padding-top: 550px;
+
+  .container {
+    z-index: 2;
+  }
+
+  &::before {
+    content: '';
+    width: 100%;
+    height: 50%;
+    background: linear-gradient(0deg, #060606 0%, rgba(6, 6, 6, 0) 100%);
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    z-index: 1;
+  }
+
+  .h2 {
+    font-size: 56px;
+    line-height: 130%;
+  }
+
+  &Descr {
+    max-width: 590px;
+    margin-bottom: 80px;
+  }
+
+  &Form {
+    padding: 32px;
+    background: #fff;
+    max-width: 465px;
+    margin-left: auto;
+  }
+}
+
+.consultSocials {
+  display: flex;
+  align-items: center;
+  column-gap: 70px;
+
+  ul {
+    display: flex;
+    column-gap: 12px;
+
+    li {
+      &:first-child {
+        a {
+          svg {
+            width: 24px;
+            height: 23px;
+          }
+        }
+      }
+
+      a {
+        background-color: #fff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 64px;
+        height: 64px;
+
+        &:hover {
+          background-color: #bb9460;
+
+          svg {
+            fill: #fff;
+          }
+        }
+
+        svg {
+          width: 30px;
+          height: 30px;
+          fill: #000;
+        }
+      }
+    }
+  }
+
+}
+
+.consultPhone {
+  color: #fff;
+  font-weight: 500;
+  font-size: 28px;
+  line-height: 130%;
+  transition: color .2s linear;
+
+  &:hover {
+    color: rgba($color: #fff, $alpha: .7);
+  }
+}

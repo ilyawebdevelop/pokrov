@@ -1,0 +1,41 @@
+.why {
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  padding-top: 700px;
+
+
+  .intro-title {
+    max-width: 510px;
+  }
+
+  &-card {
+    min-height: 345px;
+    padding: 28px 24px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    &-icon {
+      margin-bottom: 105px;
+      width: 24px;
+      height: 24px;
+    }
+
+    &-title {
+      font-weight: 500;
+      font-size: 24px;
+      line-height: 130%;
+      margin-bottom: 13px;
+      max-width: 250px;
+    }
+
+    &-descr {
+      font-weight: 500;
+      font-size: 18px;
+      line-height: 150%;
+    }
+  }
+
+}

@@ -1,0 +1,16 @@
+.solutions {
+  .ways-card {
+    transition: background-color .2s linear;
+    &:hover {
+      background-color: var(--dark-green) !important;
+
+      .ways-card-title,
+      .ways-card-descr {
+        color: #fff;
+      }
+      .ways-card-icon {
+        fill: #fff;
+      }
+    }
+  }
+}

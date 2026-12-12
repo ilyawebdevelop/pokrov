@@ -1,0 +1,137 @@
+// btn
+.button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  transition: background-color .2s linear, color .2s linear;
+  column-gap: 10px;
+  height: 64px;
+  font-size: 18px;
+  padding-left: 24px;
+  padding-right: 24px;
+  cursor: pointer;
+
+  &--lg {
+    height: 65px;
+
+    @media(max-width: 991px) {
+      height: 50px;
+    }
+  }
+
+  &--white {
+    background-color: #fff;
+  }
+
+  &--brown {
+    background-color: #bb9460;
+    color: #fff;
+
+    svg {
+      fill: #fff;
+      stroke: transparent;
+    }
+  }
+
+  &--green {
+    background-color: #00817D;
+    color: #fff;
+    &:hover {
+      background-color: var(--black);
+    }
+
+    svg {
+      fill: #fff;
+      stroke: transparent;
+    }
+  }
+
+  &--black {
+    background-color: var(--black);
+    color: #fff;
+
+    svg {
+      fill: #fff;
+      stroke: transparent;
+    }
+  }
+
+  svg {
+    width: 28px;
+    height: 28px;
+  }
+  &.w-100 {
+    width: 100%;
+  }
+}
+
+.headerConsBtn {
+  display: flex;
+  column-gap: 12px;
+  align-items: center;
+  font-weight: 600;
+  font-size: 15px;
+  text-transform: uppercase;
+  color: #fff;
+
+  &:hover {
+    color: rgba($color: #fff, $alpha: .5);
+
+    svg {
+      fill: rgba($color: #fff, $alpha: .5);
+    }
+  }
+
+  svg {
+    width: 24px;
+    height: 24px;
+    fill: #fff;
+  }
+}
+.play-btn {
+  background-color: #fff;
+  svg {
+    width: 32px;
+    height: 32px;
+  }
+  &.w-128 {
+    svg {
+      width: 64px;
+      height: 64px;
+    }
+  }
+  &:hover {
+    svg {
+      transform: scale(1.1);
+    }
+  }
+}
+.play-btn {
+  width: 64px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  flex-shrink: 0;
+  svg {
+    fill: #00817D;
+    transition: transform .2s linear;
+  }
+  &.w-128 {
+    width: 128px;
+    height: 128px;
+  }
+}
+.reviewsCardLink{
+  background-color: #00817d;
+  padding: 8px 8px 8px 12px;
+  display: flex;
+  column-gap: 18px;
+  width: fit-content;
+  
+  span {
+    color: #fff;
+  }
+}

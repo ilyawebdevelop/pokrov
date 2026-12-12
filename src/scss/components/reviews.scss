@@ -1,0 +1,272 @@
+.reviews {
+  &Slider {
+    overflow: visible;
+    margin-bottom: 42px;
+
+    .navArrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 1;
+
+      &Prev {
+        left: -24px;
+      }
+
+      &Next {
+        right: -24px;
+      }
+    }
+  }
+
+  &About {
+    background: #fff;
+    padding: 40px 32px 32px;
+
+    &Descr {
+      max-width: 550px;
+    }
+
+    &L {
+      border-right: 1px solid #f5f5f5;
+    }
+
+    &R {
+      padding-left: 32px;
+
+    }
+
+    &Stat {
+      ul {
+        display: grid;
+        grid-template-columns: repeat(12, 1fr);
+
+        li {
+          grid-column: 4 span;
+        }
+      }
+    }
+
+    &Num {
+      font-weight: 500;
+      font-size: 56px;
+      text-align: center;
+    }
+
+    &Logo {
+      display: flex;
+      justify-content: center;
+      padding-top: 35px;
+      margin-top: 35px;
+      border-top: 1px solid #f5f5f5;
+
+      &:hover {
+        opacity: .75;
+      }
+
+      img {
+        width: 106px;
+      }
+    }
+
+    &Stars {
+      display: flex;
+      justify-content: center;
+      column-gap: 0px;
+      margin-top: 24px;
+
+      &.star_1 {
+        svg {
+
+          &:nth-child(1) {
+            fill: #DEA251;
+          }
+
+          &:nth-child(2),
+          &:nth-child(3),
+          &:nth-child(4),
+          &:nth-child(5) {
+            fill: rgba($color: #DEA251, $alpha: .4);
+          }
+        }
+      }
+
+      &.star_2 {
+        svg {
+
+          &:nth-child(1),
+          &:nth-child(2) {
+            fill: #DEA251;
+          }
+
+          &:nth-child(3),
+          &:nth-child(4),
+          &:nth-child(5) {
+            fill: rgba($color: #DEA251, $alpha: .4);
+          }
+        }
+      }
+
+      &.star_3 {
+        svg {
+
+          &:nth-child(1),
+          &:nth-child(2),
+          &:nth-child(3) {
+            fill: #DEA251;
+          }
+
+          &:nth-child(4),
+          &:nth-child(5) {
+            fill: rgba($color: #DEA251, $alpha: .4);
+          }
+        }
+      }
+
+      &.star_4 {
+        svg {
+
+          &:nth-child(1),
+          &:nth-child(2),
+          &:nth-child(3),
+          &:nth-child(4) {
+            fill: #DEA251;
+          }
+
+          &:nth-child(5) {
+            fill: rgba($color: #DEA251, $alpha: .4);
+          }
+        }
+      }
+
+      &.star_5 {
+        svg {
+
+          &:nth-child(1),
+          &:nth-child(2),
+          &:nth-child(3),
+          &:nth-child(4),
+          &:nth-child(5) {
+            fill: #DEA251;
+          }
+        }
+      }
+
+      svg {
+        width: 24px;
+        height: 24px;
+
+        @media(max-width: 1199px) {
+          width: 16px;
+          height: 16px;
+        }
+      }
+    }
+  }
+
+  &Card {
+    background: #fff;
+
+    &.text-card {
+      padding: 32px;
+    }
+  }
+}
+
+.reviews-video-card {
+  display: flex;
+  padding: 8px 0 8px 8px;
+}
+
+.reviews-video-card-image-wrap {
+  position: relative;
+  flex-shrink: 0;
+
+  &:hover {
+    .play-btn {
+      svg {
+        transform: scale(1.2);
+      }
+    }
+  }
+
+  .play-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left: 0;
+    right: 0;
+    margin: auto;
+    background-color: #fff;
+  }
+}
+
+.reviews-video-card-image {
+  width: 210px;
+  height: 312px;
+  object-fit: cover;
+  min-height: 100%;
+}
+
+.reviews-video-card-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  row-gap: 20px;
+  padding-left: 24px;
+  padding-top: 24px;
+  padding-bottom: 12px;
+  padding-right: 24px;
+}
+
+.reviews-card-title {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 140%;
+}
+
+.reviewsCardStarsWrap {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  column-gap: 20px;
+  margin-top: auto;
+
+  .reviewsAboutStars {
+    margin-top: 0;
+  }
+}
+
+.reviewsCard {
+  .js-show-more {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 140%;
+    text-decoration: underline;
+    text-decoration-skip-ink: none;
+  }
+
+  .cardText .content {
+    margin-bottom: 16px;
+
+    &--hidden {
+      overflow: hidden;
+      -webkit-line-clamp: 3;
+      display: -webkit-box;
+      -webkit-box-orient: vertical;
+    }
+  }
+  &.text-card {
+    display: flex;
+    flex-direction: column;
+    .cardText {
+      margin-bottom: 24px;
+    }
+  }
+}
+.reviewsSlide{
+  height: auto;
+  .reviewsCard {
+    height: 100%;
+  }
+}

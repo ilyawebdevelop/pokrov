@@ -1,0 +1,79 @@
+.steps {
+  padding-top: 260px;
+
+  &Grid {
+    display: flex;
+    flex-direction: column;
+    row-gap: 150px;
+  }
+
+  &Card {
+    background-color: #fff;
+    padding: 40px 40px 32px 32px;
+    max-width: 460px;
+
+    &:nth-child(even) {
+      margin-left: auto;
+    }
+
+    .button {
+      margin-top: 32px;
+    }
+
+    &Count {
+      font-weight: 500;
+      font-size: 56px;
+      line-height: 130%;
+      color: rgba(6, 6, 6, 0.25);
+      margin-bottom: 65px;
+    }
+
+    &Title {
+      font-weight: 500;
+      font-size: 28px;
+      line-height: 130%;
+      margin-bottom: 15px;
+
+      span {
+        color: var(--green);
+      }
+    }
+
+    &Descr {
+      font-weight: 500;
+      font-size: 22px;
+      line-height: 150%;
+    }
+  }
+}
+
+.steps-sticky {
+  position: sticky;
+  top: 100px;
+  height: fit-content;
+}
+
+.stepsImageDescr {
+  color: rgba(255, 255, 255, 0.5);
+  font-weight: 500;
+  font-size: 32px;
+  line-height: 140%;
+  position: absolute;
+  bottom: 80px;
+  left: 0;
+  span {
+    color: #fff;
+  }
+}
+.stepsImageWrap{
+  &::before {
+    content: '';
+    display: block;
+    width: 100%;
+    position: absolute;
+    height: 50%;
+    bottom: 0;
+    left: 0;
+    background: linear-gradient(0deg, #060606 0%, rgba(6, 6, 6, 0) 100%);
+  }
+}
