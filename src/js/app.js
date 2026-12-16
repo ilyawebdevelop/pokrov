@@ -41,6 +41,44 @@ document.querySelectorAll('.reviewsSlider').forEach(n => {
   });
 });
 
+// Инициализация слайдера galSlider
+document.querySelectorAll('.galSlider').forEach(n => {
+  const mySwiperGal = new Swiper(n, {
+    slidesPerView: 'auto',
+    spaceBetween: 0,
+    speed: 600,
+    autoplay: true,
+  });
+});
+
+// Инициализация слайдера thinkSlider
+document.querySelectorAll('.thinkSlider').forEach(n => {
+  const mySwiperThink = new Swiper(n, {
+    slidesPerView: 3,
+    spaceBetween: 24,
+    speed: 600,
+    autoplay: false,
+    navigation: {
+      nextEl: n.closest('.swiperW')?.querySelector('.navArrowNext'),
+      prevEl: n.closest('.swiperW')?.querySelector('.navArrowPrev'),
+    },
+  });
+});
+
+// Инициализация слайдера docSlider
+document.querySelectorAll('.docSlider').forEach(n => {
+  const mySwiperDoc = new Swiper(n, {
+    slidesPerView: 'auto',
+    spaceBetween: 24,
+    speed: 600,
+    autoplay: true,
+    navigation: {
+      nextEl: n.closest('.swiperW')?.querySelector('.navArrowNext'),
+      prevEl: n.closest('.swiperW')?.querySelector('.navArrowPrev'),
+    },
+  });
+});
+
 let jsShowMore = document.querySelectorAll('.js-show-more');
 
 jsShowMore.forEach(el => {

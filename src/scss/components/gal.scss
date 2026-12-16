@@ -1,0 +1,56 @@
+.about-gal {
+  overflow: hidden;
+
+  .h2 {
+    max-width: 710px;
+  }
+
+  .sectDescr {
+    max-width: 670px;
+  }
+}
+
+.galSlider {
+  overflow: visible;
+
+  &:nth-child(1) {
+    .swiper-slide {
+      img {
+        height: 638px;
+      }
+    }
+  }
+
+  &:nth-child(2) {
+    .swiper-slide {
+      img {
+        height: 480px;
+      }
+    }
+  }
+
+  &:nth-child(3) {
+    .swiper-slide {
+      img {
+        height: 360px;
+      }
+    }
+  }
+
+  .swiper-slide {
+    width: auto;
+    display: flex;
+    max-width: calc(100% - 50px);
+    transition: filter .2s linear;
+    filter: grayscale(1);
+
+    &:hover {
+      filter: grayscale(0);
+    }
+
+    img {
+      width: 100%;
+      object-fit: cover;
+    }
+  }
+}

@@ -37,6 +37,7 @@
   &--green {
     background-color: #00817D;
     color: #fff;
+
     &:hover {
       background-color: var(--black);
     }
@@ -50,6 +51,9 @@
   &--black {
     background-color: var(--black);
     color: #fff;
+    &:hover {
+      background-color: var(--green);
+    }
 
     svg {
       fill: #fff;
@@ -61,6 +65,7 @@
     width: 28px;
     height: 28px;
   }
+
   &.w-100 {
     width: 100%;
   }
@@ -74,13 +79,11 @@
   font-size: 15px;
   text-transform: uppercase;
   color: #fff;
+  transition: border-color .2s linear;
+  border-bottom: 2px solid transparent;
 
   &:hover {
-    color: rgba($color: #fff, $alpha: .5);
-
-    svg {
-      fill: rgba($color: #fff, $alpha: .5);
-    }
+    border-color: #01625F;
   }
 
   svg {
@@ -89,24 +92,29 @@
     fill: #fff;
   }
 }
+
 .play-btn {
   background-color: #fff;
+
   svg {
     width: 32px;
     height: 32px;
   }
+
   &.w-128 {
     svg {
       width: 64px;
       height: 64px;
     }
   }
+
   &:hover {
     svg {
       transform: scale(1.1);
     }
   }
 }
+
 .play-btn {
   width: 64px;
   height: 64px;
@@ -115,23 +123,38 @@
   justify-content: center;
   border-radius: 50%;
   flex-shrink: 0;
+
   svg {
     fill: #00817D;
     transition: transform .2s linear;
   }
+
   &.w-128 {
     width: 128px;
     height: 128px;
   }
 }
-.reviewsCardLink{
+
+.reviewsCardLink {
   background-color: #00817d;
   padding: 8px 8px 8px 12px;
   display: flex;
   column-gap: 18px;
   width: fit-content;
-  
+
   span {
     color: #fff;
   }
+}
+
+.about-gal-more-btn {
+  position: absolute;
+  bottom: 50px;
+  left: 0;
+  right: 0;
+  z-index: 1;
+}
+
+.loadMoreBtn {
+  column-gap: 25px;
 }

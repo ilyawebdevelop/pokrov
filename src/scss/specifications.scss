@@ -205,7 +205,9 @@ table {
 .container-fluid {
   max-width: 100%;
 }
-
+.bg--white {
+  background-color: #fff;
+}
 .bg--black {
   background-color: var(--black);
 }
@@ -243,6 +245,10 @@ h1,
   @media(max-width: 1199px) {
     font-size: 32px;
   }
+  &.fz-72 {
+    font-size: 72px;
+    line-height: 130%;
+  }
 }
 
 h2,
@@ -255,6 +261,10 @@ h2,
 
   &.h2--lg {
     font-size: 56px;
+    line-height: 130%;
+  }
+  &.fz-64 {
+    font-size: 64px;
     line-height: 130%;
   }
 }
@@ -415,4 +425,7 @@ h3,
 
 .form:has(.agreement input:checked) .agreement label .rect {
   background-image: url('@img/icons/check.svg');
+}
+.sect-page {
+  padding-top: 240px;
 }

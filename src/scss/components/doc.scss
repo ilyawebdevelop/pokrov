@@ -1,0 +1,42 @@
+.doc {
+  overflow: hidden;
+
+  .sectDescr {
+    font-size: 32px;
+    line-height: 140%;
+  }
+
+  &Slider {
+    overflow: visible;
+
+    .navArrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 1;
+
+      &Prev {
+        left: -24px;
+      }
+
+      &Next {
+        right: -24px;
+      }
+    }
+  }
+
+  &Slide {
+    width: auto;
+    transition: opacity .2s linear;
+
+    &:hover {
+      opacity: .85;
+    }
+
+    img {
+      width: 220px;
+      height: 310px;
+      object-fit: contain;
+    }
+  }
+}

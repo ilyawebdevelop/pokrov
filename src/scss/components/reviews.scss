@@ -256,16 +256,61 @@
       -webkit-box-orient: vertical;
     }
   }
+
   &.text-card {
     display: flex;
     flex-direction: column;
+
     .cardText {
       margin-bottom: 24px;
     }
   }
 }
-.reviewsSlide{
+
+.reviewsSlide {
   height: auto;
+
+  .reviewsCard {
+    height: 100%;
+  }
+}
+
+.reviewsNav {
+  ul {
+    display: flex;
+    column-gap: 12px;
+    row-gap: 12px;
+    flex-wrap: wrap;
+
+    li {
+      a {
+        background-color: #fff;
+        font-size: 16px;
+        font-weight: 500;
+        min-height: 48px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding-left: 16px;
+        padding-right: 16px;
+
+        &:hover {
+          background-color: var(--green);
+          color: #fff;
+        }
+      }
+
+      &.active {
+        a {
+          background-color: var(--main-color);
+          color: #fff;
+        }
+      }
+    }
+  }
+}
+
+.grid {
   .reviewsCard {
     height: 100%;
   }

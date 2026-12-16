@@ -55,8 +55,35 @@
     font-size: 15px;
     text-transform: uppercase;
     color: #fff;
+    border-bottom: 2px solid transparent;
+    transition: border-color .2s linear;
     &:hover {
-      color: rgba($color: #fff, $alpha: .5);
+      border-color: #01625F;
     }
+  }
+  &--black {
+    .headerNav > ul > li > a {
+      color: rgba($color: #060606, $alpha: .5);
+      &:hover {
+        color: #060606;
+      }
+    }
+    .headerConsBtn {
+      color: var(--main-color);
+      svg {
+        fill: var(--main-color);
+      }
+    }
+    .headerPhone {
+      color: var(--main-color);    
+    }
+    .hamburger {
+      div {
+        background-color: rgba($color: #060606, $alpha: .5);
+      }
+    }
+  }
+  &--pb {
+    padding-bottom: 45px;
   }
 }

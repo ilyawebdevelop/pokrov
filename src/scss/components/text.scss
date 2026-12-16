@@ -27,6 +27,12 @@ a.text--white:hover {
 .text--white-50 {
   color: rgba($color: #fff, $alpha: .5);
 }
+.color--red {
+  color: #da1616;
+}
+.color--green {
+  color: var(--green);
+}
 
 .text-2b {
   color: #2b2b2b;
@@ -58,4 +64,13 @@ a.text--white:hover {
 .fz-32 {
   font-size: 32px;
   line-height: normal;
+}
+.fz-92 {
+  font-size: 92px;
+  line-height: 100%;
+  .fz-32 {
+    font-size: 32px;
+    line-height: normal;
+    margin-left: 5px;
+  }
 }

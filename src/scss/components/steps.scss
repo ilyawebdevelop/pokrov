@@ -77,3 +77,36 @@
     background: linear-gradient(0deg, #060606 0%, rgba(6, 6, 6, 0) 100%);
   }
 }
+.bankrot-steps-baner {
+  padding: 28px 25px 24px 24px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  min-height: unset;
+  margin-bottom: 250px;
+}
+.steps{
+  .why-card-descr {
+    max-width: 590px;
+  }
+  .why-card-title{
+    max-width: 400px;
+  }
+  .why-card-icon {
+    margin-bottom: 46px;
+  }
+}
+.bankrot-steps{
+  padding-top: 120px;
+}
+.procedure {
+  border-bottom: 4px solid #fff;
+}
+.about-steps{
+  .h2 {
+    max-width: 670px;
+  }
+  .sectDescr{
+    max-width: 930px;
+  }
+}

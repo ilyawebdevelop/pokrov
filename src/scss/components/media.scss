@@ -1,0 +1,12 @@
+.about-media-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 24px;
+}
+.about-media-logo{
+  grid-column: 2 span;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 150px;
+}
