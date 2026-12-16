@@ -179,14 +179,6 @@
     font-weight: 500;
     color: rgba(6, 6, 6, .7);
   }
-
-  &-grid {
-    row-gap: 24px;
-
-    &> .col-xl-6 {
-      grid-column: span 6;
-    }
-  }
 }
 
 .vac-card {
@@ -246,13 +238,6 @@
 @include high-tablet {
   .vac-content {
     padding-top: 230px;
-
-    &-head,
-    &-grid {
-      &> .col-xl-6 {
-        grid-column: span 6;
-      }
-    }
   }
 
   .vac-card {
@@ -268,13 +253,6 @@
 @include small-tablet {
   .vac-content {
     padding-top: 200px;
-
-    &-head,
-    &-grid {
-      &> .col-xl-6 {
-        grid-column: 1 / -1;
-      }
-    }
 
     &-title br {
       display: none;
