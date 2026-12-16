@@ -2585,6 +2585,7 @@ h3,
   padding-left: 24px;
   padding-right: 24px;
   cursor: pointer;
+  font-weight: 500;
 }
 .button--lg {
   height: 65px;
@@ -3457,6 +3458,105 @@ a.text--white:hover {
   }
   .vac-intro-title {
     font-size: 28px;
+  }
+}
+.vac-content {
+  padding-top: 260px;
+}
+.vac-content-title {
+  margin-bottom: 24px;
+}
+.vac-content-descr {
+  max-width: 620px;
+  line-height: 140%;
+  font-weight: 500;
+  color: rgba(6, 6, 6, 0.7);
+}
+.vac-content-grid {
+  row-gap: 24px;
+}
+.vac-content-grid > .col-xl-6 {
+  grid-column: span 6;
+}
+
+.vac-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 255px;
+  padding: 32px;
+  background-color: #fff;
+}
+.vac-card-icon {
+  width: 24px;
+  height: 24px;
+  margin-bottom: 45px;
+}
+.vac-card-title {
+  margin-bottom: 20px;
+  font-size: 24px;
+  line-height: 130%;
+  font-weight: 500;
+}
+.vac-card-text {
+  font-size: 18px;
+  line-height: 150%;
+  font-weight: 500;
+  color: rgba(6, 6, 6, 0.7);
+}
+.vac-card-text strong {
+  color: var(--black);
+  font-weight: 600;
+}
+.vac-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: auto;
+  padding-top: 50px;
+}
+.vac-card-exp {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+@media (max-width: 1440px) {
+  .vac-content {
+    padding-top: 260px;
+  }
+}
+@media (max-width: 991px) {
+  .vac-content {
+    padding-top: 230px;
+  }
+  .vac-content-head > .col-xl-6, .vac-content-grid > .col-xl-6 {
+    grid-column: span 6;
+  }
+  .vac-card {
+    min-height: 0;
+    padding: 24px;
+  }
+  .vac-card-icon {
+    margin-bottom: 24px;
+  }
+}
+@media (max-width: 767px) {
+  .vac-content {
+    padding-top: 200px;
+  }
+  .vac-content-head > .col-xl-6, .vac-content-grid > .col-xl-6 {
+    grid-column: 1/-1;
+  }
+  .vac-content-title br {
+    display: none;
+  }
+  .vac-card-footer {
+    flex-wrap: wrap;
+  }
+  .vac-card .button {
+    width: 100%;
+    justify-content: space-between;
   }
 }
 .ways .sectDescr {

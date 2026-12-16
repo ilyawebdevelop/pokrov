@@ -165,3 +165,130 @@
     font-size: 28px;
   }
 }
+// Vacancies list
+.vac-content {
+  padding-top: 260px;
+
+  &-title {
+    margin-bottom: 24px;
+  }
+
+  &-descr {
+    max-width: 620px;
+    line-height: 140%;
+    font-weight: 500;
+    color: rgba(6, 6, 6, .7);
+  }
+
+  &-grid {
+    row-gap: 24px;
+
+    &> .col-xl-6 {
+      grid-column: span 6;
+    }
+  }
+}
+
+.vac-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 255px;
+  padding: 32px;
+  background-color: #fff;
+
+  &-icon {
+    width: 24px;
+    height: 24px;
+    margin-bottom: 45px;
+  }
+
+  &-title {
+    margin-bottom: 20px;
+    font-size: 24px;
+    line-height: 130%;
+    font-weight: 500;
+  }
+
+  &-text {
+    font-size: 18px;
+    line-height: 150%;
+    font-weight: 500;
+    color: rgba(6, 6, 6, .7);
+
+    strong {
+      color: var(--black);
+      font-weight: 600;
+    }
+  }
+
+  &-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-top: auto;
+    padding-top: 50px;
+  }
+
+  &-exp {
+    font-size: 18px;
+    font-weight: 500;
+  }
+}
+
+@include big-desktop {
+  .vac-content {
+    padding-top: 260px;
+  }
+}
+
+@include high-tablet {
+  .vac-content {
+    padding-top: 230px;
+
+    &-head,
+    &-grid {
+      &> .col-xl-6 {
+        grid-column: span 6;
+      }
+    }
+  }
+
+  .vac-card {
+    min-height: 0;
+    padding: 24px;
+
+    &-icon {
+      margin-bottom: 24px;
+    }
+  }
+}
+
+@include small-tablet {
+  .vac-content {
+    padding-top: 200px;
+
+    &-head,
+    &-grid {
+      &> .col-xl-6 {
+        grid-column: 1 / -1;
+      }
+    }
+
+    &-title br {
+      display: none;
+    }
+  }
+
+  .vac-card {
+    &-footer {
+      flex-wrap: wrap;
+    }
+
+    .button {
+      width: 100%;
+      justify-content: space-between;
+    }
+  }
+}
