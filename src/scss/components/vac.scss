@@ -1,0 +1,167 @@
+// Vacancies intro
+.intro-vacancies {
+  background-color: #8a8a8a;
+  min-height: 100vh;
+  padding-top: 230px;
+  padding-bottom: 90px;
+  overflow: hidden;
+
+  .sectImage {
+    object-position: top center;
+  }
+
+  .container {
+    position: relative;
+    z-index: 1;
+  }
+}
+
+.vac-intro {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  row-gap: 150px;
+  min-height: calc(100vh - 320px);
+
+  &-title {
+    max-width: 780px;
+    margin-bottom: 28px;
+  }
+
+  &-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    max-width: 690px;
+
+    li {
+      display: flex;
+      align-items: center;
+      min-height: 48px;
+      padding: 6px 16px;
+      background: rgba(255, 255, 255, 0.25);
+      color: #fff;
+      font-size: 16px;
+      font-weight: 500;
+      line-height: 120%;
+    }
+  }
+
+  &-bottom {
+    max-width: 700px;
+  }
+
+  &-descr {
+    color: #fff;
+    font-size: 24px;
+    line-height: 140%;
+    font-weight: 500;  
+    margin-bottom: 50px;
+  }
+
+  &-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  &-btn--ghost {
+    background-color: rgba(255, 255, 255, .25);
+    color: #fff;
+
+    svg {
+      fill: #fff;
+      stroke: transparent;
+    }
+
+    &:hover {
+      background-color: #fff;
+      color: var(--black);
+
+      svg {
+        fill: var(--black);
+      }
+    }
+  }
+}
+
+@include big-desktop {
+  .intro-vacancies {
+    padding-top: 210px;
+  }
+
+  .vac-intro-title {
+    font-size: 48px;
+  }
+}
+
+@include high-desktop {
+  .intro-vacancies {
+    padding-top: 190px;
+    padding-bottom: 70px;
+  }
+
+  .vac-intro {
+    min-height: calc(100vh - 260px);
+
+    &-title {
+      font-size: 42px;
+    }
+  }
+}
+
+@include high-tablet {
+  .intro-vacancies {
+    min-height: 640px;
+    padding-top: 160px;
+    padding-bottom: 50px;
+  }
+
+  .vac-intro {
+    min-height: 0;
+    row-gap: 60px;
+
+    &-title {
+      font-size: 36px;
+      margin-bottom: 20px;
+
+      br {
+        display: none;
+      }
+    }
+
+    &-descr {
+      font-size: 18px;
+      margin-bottom: 24px;
+    }
+
+    &-tags li {
+      min-height: 28px;
+      padding: 5px 12px;
+      font-size: 13px;
+    }
+  }
+}
+
+@include small-tablet {
+  .vac-intro-actions {
+    flex-direction: column;
+    align-items: stretch;
+    max-width: 320px;
+
+    .button {
+      width: 100%;
+      justify-content: space-between;
+    }
+  }
+}
+
+@include mobile {
+  .intro-vacancies {
+    min-height: auto;
+  }
+
+  .vac-intro-title {
+    font-size: 28px;
+  }
+}

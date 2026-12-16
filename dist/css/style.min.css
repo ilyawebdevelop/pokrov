@@ -2398,6 +2398,11 @@ h1,
     font-size: 32px;
   }
 }
+h1.fz-64,
+.h1.fz-64 {
+  font-size: 64px;
+  line-height: 130%;
+}
 h1.fz-72,
 .h1.fz-72 {
   font-size: 72px;
@@ -3314,6 +3319,146 @@ a.text--white:hover {
   z-index: 2;
 }
 
+.intro-vacancies {
+  background-color: #8a8a8a;
+  min-height: 100vh;
+  padding-top: 230px;
+  padding-bottom: 90px;
+  overflow: hidden;
+}
+.intro-vacancies .sectImage {
+  object-position: top center;
+}
+.intro-vacancies .container {
+  position: relative;
+  z-index: 1;
+}
+
+.vac-intro {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  row-gap: 150px;
+  min-height: calc(100vh - 320px);
+}
+.vac-intro-title {
+  max-width: 780px;
+  margin-bottom: 28px;
+}
+.vac-intro-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  max-width: 690px;
+}
+.vac-intro-tags li {
+  display: flex;
+  align-items: center;
+  min-height: 48px;
+  padding: 6px 16px;
+  background: rgba(255, 255, 255, 0.25);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 120%;
+}
+.vac-intro-bottom {
+  max-width: 700px;
+}
+.vac-intro-descr {
+  color: #fff;
+  font-size: 24px;
+  line-height: 140%;
+  font-weight: 500;
+  margin-bottom: 50px;
+}
+.vac-intro-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.vac-intro-btn--ghost {
+  background-color: rgba(255, 255, 255, 0.25);
+  color: #fff;
+}
+.vac-intro-btn--ghost svg {
+  fill: #fff;
+  stroke: transparent;
+}
+.vac-intro-btn--ghost:hover {
+  background-color: #fff;
+  color: var(--black);
+}
+.vac-intro-btn--ghost:hover svg {
+  fill: var(--black);
+}
+
+@media (max-width: 1440px) {
+  .intro-vacancies {
+    padding-top: 210px;
+  }
+  .vac-intro-title {
+    font-size: 48px;
+  }
+}
+@media (max-width: 1199px) {
+  .intro-vacancies {
+    padding-top: 190px;
+    padding-bottom: 70px;
+  }
+  .vac-intro {
+    min-height: calc(100vh - 260px);
+  }
+  .vac-intro-title {
+    font-size: 42px;
+  }
+}
+@media (max-width: 991px) {
+  .intro-vacancies {
+    min-height: 640px;
+    padding-top: 160px;
+    padding-bottom: 50px;
+  }
+  .vac-intro {
+    min-height: 0;
+    row-gap: 60px;
+  }
+  .vac-intro-title {
+    font-size: 36px;
+    margin-bottom: 20px;
+  }
+  .vac-intro-title br {
+    display: none;
+  }
+  .vac-intro-descr {
+    font-size: 18px;
+    margin-bottom: 24px;
+  }
+  .vac-intro-tags li {
+    min-height: 28px;
+    padding: 5px 12px;
+    font-size: 13px;
+  }
+}
+@media (max-width: 767px) {
+  .vac-intro-actions {
+    flex-direction: column;
+    align-items: stretch;
+    max-width: 320px;
+  }
+  .vac-intro-actions .button {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+@media (max-width: 575px) {
+  .intro-vacancies {
+    min-height: auto;
+  }
+  .vac-intro-title {
+    font-size: 28px;
+  }
+}
 .ways .sectDescr {
   max-width: 950px;
   font-size: 32px;
