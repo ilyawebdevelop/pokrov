@@ -2,7 +2,7 @@ markdown
 # Правила проекта (Gulp + WordPress + Carbon Fields)
 
 ## Общий стек
-- Верстка: семантический HTML5, SCSS (методология БЭМ), чистый JavaScript (ES6+, без jQuery).
+- Верстка: семантический HTML5, SCSS (методология БЭМ в стиле camelCase), например: `.heroSection`, `.heroTitle`, `.heroTitleActive`, чистый JavaScript (ES6+, без jQuery).
 - Сборка: Gulp. Не меняй структуру папок и конфиг gulpfile.js без прямой просьбы.
 - CMS: WordPress (свежая версия), плагин Carbon Fields v3.
 

@@ -91,3 +91,113 @@
     color: rgba($color: #fff, $alpha: .7);
   }
 }
+@include high-tablet {
+  .consult {
+    padding-top: 320px;
+    padding-bottom: 60px;
+
+    .sectImage {
+      object-position: center top;
+    }
+
+    .grid {
+      row-gap: 16px;
+    }
+
+    .sect-name {
+      margin-bottom: 24px;
+    }
+
+    .h2 {
+      font-size: 32px;
+      line-height: 130%;
+    }
+
+    &Descr {
+      margin-bottom: 24px;
+      font-size: 16px;
+      line-height: 150%;
+    }
+
+    &Form {
+      width: 100%;
+      max-width: 465px;
+      margin-left: 0;
+      padding: 20px;
+
+      .inputW {
+        margin-bottom: 12px;
+      }
+
+      .formInput {
+        padding-left: 16px;
+        font-size: 16px;
+      }
+
+      .agreement {
+        margin-bottom: 16px;
+
+        .rect {
+          width: 28px;
+          height: 28px;
+          background-size: 12px;
+        }
+      }
+
+      .button {
+        height: 56px;
+        padding: 0 20px;
+        column-gap: 12px;
+        font-size: 16px;
+
+        svg {
+          width: 24px;
+          height: 24px;
+        }
+      }
+    }
+  }
+
+  .consultSocials {
+    flex-direction: column;
+    align-items: flex-start;
+    row-gap: 24px;
+
+    ul {
+      column-gap: 12px;
+
+      li {
+        a {
+          width: 56px;
+          height: 56px;
+
+          svg {
+            width: 24px;
+            height: 24px;
+          }
+        }
+
+        &:first-child {
+          a {
+            svg {
+              width: 20px;
+              height: 19px;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .consultPhone {
+    font-size: 24px;
+  }
+}
+
+@include mobile {
+  .consult {
+    .container {
+      padding: 0 16px;
+    }
+  }
+}

@@ -2398,6 +2398,11 @@ h1,
     font-size: 32px;
   }
 }
+h1.fz-40,
+.h1.fz-40 {
+  font-size: 40px;
+  line-height: 130%;
+}
 h1.fz-64,
 .h1.fz-64 {
   font-size: 64px;
@@ -3130,6 +3135,10 @@ h3,
 
 .mb-18 {
   margin-bottom: 18px;
+}
+
+.mb-20 {
+  margin-bottom: 20px;
 }
 
 .mb-24 {
@@ -4606,6 +4615,89 @@ a.text--white:hover {
   color: rgba(255, 255, 255, 0.7);
 }
 
+@media (max-width: 991px) {
+  .consult {
+    padding-top: 320px;
+    padding-bottom: 60px;
+  }
+  .consult .sectImage {
+    object-position: center top;
+  }
+  .consult .grid {
+    row-gap: 16px;
+  }
+  .consult .sect-name {
+    margin-bottom: 24px;
+  }
+  .consult .h2 {
+    font-size: 32px;
+    line-height: 130%;
+  }
+  .consultDescr {
+    margin-bottom: 24px;
+    font-size: 16px;
+    line-height: 150%;
+  }
+  .consultForm {
+    width: 100%;
+    max-width: 465px;
+    margin-left: 0;
+    padding: 20px;
+  }
+  .consultForm .inputW {
+    margin-bottom: 12px;
+  }
+  .consultForm .formInput {
+    padding-left: 16px;
+    font-size: 16px;
+  }
+  .consultForm .agreement {
+    margin-bottom: 16px;
+  }
+  .consultForm .agreement .rect {
+    width: 28px;
+    height: 28px;
+    background-size: 12px;
+  }
+  .consultForm .button {
+    height: 56px;
+    padding: 0 20px;
+    column-gap: 12px;
+    font-size: 16px;
+  }
+  .consultForm .button svg {
+    width: 24px;
+    height: 24px;
+  }
+  .consultSocials {
+    flex-direction: column;
+    align-items: flex-start;
+    row-gap: 24px;
+  }
+  .consultSocials ul {
+    column-gap: 12px;
+  }
+  .consultSocials ul li a {
+    width: 56px;
+    height: 56px;
+  }
+  .consultSocials ul li a svg {
+    width: 24px;
+    height: 24px;
+  }
+  .consultSocials ul li:first-child a svg {
+    width: 20px;
+    height: 19px;
+  }
+  .consultPhone {
+    font-size: 24px;
+  }
+}
+@media (max-width: 575px) {
+  .consult .container {
+    padding: 0 16px;
+  }
+}
 .about-gal {
   overflow: hidden;
 }
@@ -4944,7 +5036,7 @@ a.text--white:hover {
   margin-top: 40px;
   margin-bottom: 16px;
   font-family: var(--font-family);
-  font-size: 28px;
+  font-size: 24px;
   line-height: 130%;
   font-weight: 500;
   color: var(--main-color);
@@ -4961,7 +5053,7 @@ a.text--white:hover {
   list-style: decimal;
 }
 .article-content li {
-  margin-bottom: 8px;
+  margin-bottom: 4px;
 }
 .article-content strong {
   font-weight: 600;
@@ -4987,26 +5079,28 @@ a.text--white:hover {
   margin: 40px 0;
   padding: 32px;
   background-color: #fff;
+  border-left: 4px solid var(--green);
 }
 .article-advice-body {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
   flex: 1;
   min-width: 0;
 }
 .article-advice-label {
   margin-bottom: 24px;
-  font-size: 18px;
-  line-height: 130%;
   font-weight: 500;
-  color: var(--main-color);
+  font-size: 24px;
+  line-height: 110%;
 }
 .article-advice-text {
   margin-bottom: 0;
   font-size: 16px;
   line-height: 150%;
-  color: rgba(6, 6, 6, 0.8);
+  color: rgba(6, 6, 6, 0.7);
+  max-width: 550px;
+  margin-top: auto;
+  font-weight: 500;
 }
 .article-advice-expert {
   display: flex;
@@ -5020,20 +5114,24 @@ a.text--white:hover {
   aspect-ratio: 3/4;
   object-fit: cover;
   object-position: top;
-  margin-bottom: 12px;
+  margin-bottom: 24px;
 }
 .article-advice-author {
-  margin-top: auto;
-  font-size: 18px;
-  line-height: 130%;
   font-weight: 500;
-  color: var(--main-color);
+  font-size: 20px;
+  line-height: 110%;
+  margin-bottom: 8px;
+}
+.article-advice-work {
+  font-size: 14px;
+  line-height: 110%;
+  color: rgba(6, 6, 6, 0.5);
 }
 
 .article-sidebar {
   display: flex;
   flex-direction: column;
-  gap: 24px;
+  gap: 14px;
 }
 .article-sidebar-title {
   font-family: var(--font-family);
@@ -5041,6 +5139,7 @@ a.text--white:hover {
   line-height: 130%;
   font-weight: 500;
   color: var(--main-color);
+  margin-bottom: 10px;
 }
 .article-sidebar-list {
   display: flex;
@@ -5077,6 +5176,16 @@ a.text--white:hover {
 }
 .articleTitle {
   max-width: 950px;
+}
+
+.article-advice-icon {
+  width: 24px;
+  height: 24px;
+  margin-bottom: 28px;
+}
+
+.article-left {
+  padding-top: 10px;
 }
 
 .footer {
