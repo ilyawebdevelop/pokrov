@@ -13,7 +13,9 @@ a.text--white:hover {
 .color-black--70 {
   color: rgba($color: #060606, $alpha: .7);
 }
-
+.color-black--50 {
+  color: rgba($color: #060606, $alpha: .50);
+}
 .color-black--25 {
   color: rgba($color: #060606, $alpha: .25);
 }
@@ -33,7 +35,11 @@ a.text--white:hover {
 .color--green {
   color: var(--green);
 }
-
+a.hover-green {
+  &:hover {
+    color: var(--green);
+  }
+}
 .text-2b {
   color: #2b2b2b;
 }

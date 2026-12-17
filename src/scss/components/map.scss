@@ -1,0 +1,33 @@
+.map {
+  &Block {
+    display: grid;
+    grid-template-columns: 640px auto;
+
+    &Item {
+      &:not(:last-child) {
+        padding-bottom: 25px;
+        border-bottom: 1px solid #f5f5f5;
+      }
+
+      &:not(:first-child) {
+        padding-top: 25px;
+      }
+
+      .fz-24 {
+        span {}
+      }
+    }
+
+    .map {
+      iframe {
+        height: 100%;
+        width: 100%;
+        display: flex;
+      }
+    }
+  }
+}
+.contactsReq {
+  padding: 40px 32px 40px;
+  background-color: #fff;
+}
