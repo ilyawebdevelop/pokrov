@@ -5,8 +5,9 @@
   background-position: top -60px center;
   background-color: var(--black);
   position: relative;
-  @media(max-width: 1400px){
-      background-position: top 20px center;
+
+  @media(max-width: 1400px) {
+    background-position: top 20px center;
   }
 
   &-main {
@@ -25,7 +26,8 @@
       width: 100%;
       height: 50%;
       background: linear-gradient(0deg, #060606 0%, rgba(6, 6, 6, 0) 100%);
-      @media(max-width: 991px){
+
+      @media(max-width: 991px) {
         height: 70%;
       }
     }
@@ -38,6 +40,13 @@
       width: 100%;
       height: 50%;
       background: linear-gradient(0deg, #060606 35%, rgba(6, 6, 6, 0) 100%);
+
+      @media(max-width: 575px) {
+        background: linear-gradient(180deg, rgba(6, 6, 6, 0) 0%, #060606 75%);
+        height: 200px;
+        bottom: unset;
+        top: 170px;
+      }
     }
 
     .intro-title {
@@ -52,7 +61,10 @@
       line-height: 140%;
       margin-bottom: 225px;
       margin-right: 15px;
-      @media(max-width: 1400px){
+      @media(max-width: 1500px){
+        margin-bottom: 150px;
+      }
+      @media(max-width: 1400px) {
         font-size: 16px;
         max-width: 250px;
       }
@@ -71,7 +83,8 @@
       font-size: 32px;
       line-height: 140%;
       font-weight: 500;
-      @media(max-width: 1400px){
+
+      @media(max-width: 1400px) {
         font-size: 26px;
       }
 
@@ -113,8 +126,10 @@
   &-title {
     font-size: 54px;
     line-height: 130%;
-    @media(max-width: 1400px){
+
+    @media(max-width: 1500px) {
       font-size: 42px;
+      max-width: 590px;
     }
   }
 
@@ -150,11 +165,13 @@
   top: -360px;
   margin-bottom: -360px;
 }
+
 .about-stat {
   &-descr {
     max-width: 310px;
   }
 }
+
 .about-stat-cards {
   margin-bottom: -50px;
   z-index: 2;
@@ -183,7 +200,7 @@
     }
   }
 
-  .intro-main .grid > div {
+  .intro-main .grid>div {
     grid-column: span 12;
   }
 }
@@ -196,7 +213,7 @@
     &-main {
       min-height: auto;
       padding-top: 85vw;
-      padding-bottom: 35px;
+      padding-bottom: 65px;
       background-size: 210% auto;
       background-position: center top;
 
@@ -206,7 +223,7 @@
       }
 
       .grid,
-      .grid > div,
+      .grid>div,
       .d-flex {
         display: contents;
       }
@@ -245,14 +262,14 @@
     &-descr {
       order: 2;
       max-width: 100%;
-      margin: 20px 0 24px;
+      margin: 18px 0 18px;
       font-size: 16px;
       line-height: 145%;
     }
 
     .button {
       order: 3;
-      width: 100%;     
+      width: 100%;
       justify-content: space-between;
       font-size: 16px;
 
@@ -274,14 +291,16 @@
 
 @media (max-width: 575px) {
   .intro-main {
-    padding-top: 330px;
+    padding-top: 260px;
+    background-size: 500px auto;
+    background-position: center top 23px;
 
     .intro-title {
       font-size: 34px;
     }
 
     &-descr {
-      font-size: 15px;
+      font-size: 17px;
       line-height: 145%;
     }
   }

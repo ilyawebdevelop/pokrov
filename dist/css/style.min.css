@@ -2218,8 +2218,8 @@ table {
 }
 @media (max-width: 991px) {
   .sect-p {
-    padding-bottom: 35px;
-    padding-top: 35px;
+    padding-bottom: 64px;
+    padding-top: 64px;
   }
 }
 .sect-p.pb-0 {
@@ -2238,8 +2238,8 @@ table {
 }
 @media (max-width: 991px) {
   .sect-m {
-    margin-bottom: 35px;
-    margin-top: 35px;
+    margin-bottom: 64px;
+    margin-top: 64px;
   }
 }
 
@@ -3558,7 +3558,7 @@ a.hover-green:hover {
     padding-top: 24px;
   }
   .headerLogo {
-    display: block;
+    display: flex;
   }
   .headerLogo img {
     display: block;
@@ -3698,8 +3698,8 @@ a.hover-green:hover {
     height: 36px;
   }
   .headerNavInner {
-    padding-left: 12px;
-    padding-right: 12px;
+    padding-left: 15px;
+    padding-right: 15px;
     padding-top: 100px;
   }
   .hamburger {
@@ -3756,6 +3756,14 @@ a.hover-green:hover {
   height: 50%;
   background: linear-gradient(0deg, #060606 35%, rgba(6, 6, 6, 0) 100%);
 }
+@media (max-width: 575px) {
+  .intro-main::after {
+    background: linear-gradient(180deg, rgba(6, 6, 6, 0) 0%, #060606 75%);
+    height: 200px;
+    bottom: unset;
+    top: 170px;
+  }
+}
 .intro-main .intro-title {
   margin-bottom: 40px;
 }
@@ -3767,6 +3775,11 @@ a.hover-green:hover {
   line-height: 140%;
   margin-bottom: 225px;
   margin-right: 15px;
+}
+@media (max-width: 1500px) {
+  .intro-main-descr {
+    margin-bottom: 150px;
+  }
 }
 @media (max-width: 1400px) {
   .intro-main-descr {
@@ -3821,9 +3834,10 @@ a.hover-green:hover {
   font-size: 54px;
   line-height: 130%;
 }
-@media (max-width: 1400px) {
+@media (max-width: 1500px) {
   .intro-title {
     font-size: 42px;
+    max-width: 590px;
   }
 }
 .introAdv ul {
@@ -3893,7 +3907,7 @@ a.hover-green:hover {
   .intro-main {
     min-height: auto;
     padding-top: 85vw;
-    padding-bottom: 35px;
+    padding-bottom: 65px;
     background-size: 210% auto;
     background-position: center top;
   }
@@ -3931,7 +3945,7 @@ a.hover-green:hover {
   .intro-main-descr {
     order: 2;
     max-width: 100%;
-    margin: 20px 0 24px;
+    margin: 18px 0 18px;
     font-size: 16px;
     line-height: 145%;
   }
@@ -3953,13 +3967,15 @@ a.hover-green:hover {
 }
 @media (max-width: 575px) {
   .intro-main {
-    padding-top: 330px;
+    padding-top: 260px;
+    background-size: 500px auto;
+    background-position: center top 23px;
   }
   .intro-main .intro-title {
     font-size: 34px;
   }
   .intro-main-descr {
-    font-size: 15px;
+    font-size: 17px;
     line-height: 145%;
   }
 }
@@ -4196,6 +4212,16 @@ a.hover-green:hover {
   line-height: 140%;
   font-weight: 500;
 }
+@media (max-width: 1500px) {
+  .ways .sectDescr {
+    font-size: 26px;
+  }
+}
+@media (max-width: 991px) {
+  .ways .sect-name--gray {
+    color: rgba(255, 255, 255, 0.4);
+  }
+}
 .ways-grid {
   margin-bottom: 95px;
 }
@@ -4206,6 +4232,11 @@ a.hover-green:hover {
   flex-direction: column;
   justify-content: space-between;
   min-height: 464px;
+}
+@media (max-width: 1500px) {
+  .ways-card {
+    min-height: 400px;
+  }
 }
 .ways-card-title {
   font-weight: 500;
@@ -4218,15 +4249,127 @@ a.hover-green:hover {
   font-size: 22px;
   line-height: 150%;
 }
+@media (max-width: 1400px) {
+  .ways-card-descr {
+    font-size: 18px;
+  }
+}
 .ways-card-icon {
   margin-bottom: 160px;
   width: 24px;
   height: 24px;
 }
+@media (max-width: 1400px) {
+  .ways-card-icon {
+    margin-bottom: 120px;
+  }
+}
 .ways-card .button {
   margin-top: 32px;
 }
 
+@media (max-width: 1199px) {
+  .ways .sectDescr {
+    font-size: 26px;
+  }
+  .ways .ways-grid {
+    margin-bottom: 60px;
+  }
+  .ways .ways-grid > .col-xl-4 {
+    grid-column: span 4;
+  }
+  .ways .ways-grid > .col-xl-8 {
+    grid-column: span 8;
+  }
+  .ways .sect-cards-mb {
+    column-gap: 24px;
+  }
+  .ways .sect-cards-mb > div {
+    grid-column: span 6;
+  }
+  .ways .sect-cards-mb > div:not(:has(*)) {
+    display: none;
+  }
+  .ways-card {
+    padding: 28px 24px;
+    min-height: 380px;
+  }
+  .ways-card-icon {
+    margin-bottom: 80px;
+  }
+  .ways-card-descr {
+    font-size: 18px;
+  }
+}
+@media (max-width: 991px) {
+  .ways .sect-name {
+    font-size: 14px;
+    line-height: 120%;
+  }
+  .ways .sectDescr {
+    font-size: 20px;
+    line-height: 140%;
+  }
+  .ways .sectDescr.mb-35 {
+    margin-bottom: 20px;
+  }
+  .ways .ways-grid {
+    margin-bottom: 24px;
+  }
+  .ways .ways-grid > div,
+.ways .ways-grid > .col-xl-4,
+.ways .ways-grid > .col-xl-8 {
+    grid-column: span 12;
+  }
+  .ways .ways-grid .button {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .ways .ways-grid .button svg {
+    width: 24px;
+    height: 24px;
+  }
+  .ways .sect-cards-mb {
+    gap: 12px;
+    margin-bottom: 0;
+  }
+  .ways .sect-cards-mb > div {
+    grid-column: span 12;
+  }
+  .ways .sect-cards-mb > div:not(:has(*)) {
+    display: none;
+  }
+  .ways-card {
+    padding: 20px;
+    min-height: 350px;
+  }
+  .ways-card-icon {
+    width: 16px;
+    height: 16px;
+    margin-bottom: 24px;
+  }
+  .ways-card-title {
+    margin-bottom: 12px;
+  }
+  .ways-card-descr {
+    font-size: 16px;
+    line-height: 140%;
+  }
+  .ways-card .button {
+    margin-top: 12px;
+    width: 100%;
+    justify-content: space-between;
+  }
+  .ways-card .button svg {
+    width: 24px;
+    height: 24px;
+  }
+}
+@media (max-width: 575px) {
+  .ways-card {
+    padding: 20px 16px;
+  }
+}
 .help {
   padding-top: 250px;
   padding-bottom: 200px;
