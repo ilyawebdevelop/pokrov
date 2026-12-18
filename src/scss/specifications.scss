@@ -379,6 +379,9 @@ h3,
 
   &--black-25 {
     color: rgba($color: #060606, $alpha: .25);
+    @media(max-width: 991px){
+      color: rgba(6, 6, 6, 0.6);
+    }
   }
 }
 
