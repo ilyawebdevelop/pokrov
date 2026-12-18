@@ -117,3 +117,60 @@ $('.accordion-header').click(function () {
   // Переключаем (добавляем/удаляем) класс active на самом кликнутом заголовке
   $(this).toggleClass('active');
 });
+
+// Мобильное меню шапки
+document.querySelectorAll('.header').forEach((header) => {
+  const toggle = header.querySelector('.hamburger');
+  const links = header.querySelectorAll('.headerNav a');
+
+  if (!toggle) return;
+
+  const isMobile = () => window.matchMedia('(max-width: 991px)').matches;
+
+  const openMenu = () => {
+    header.classList.add('menu-open');
+    toggle.classList.add('active');
+    toggle.setAttribute('aria-expanded', 'true');
+    document.body.classList.add('hidden');
+  };
+
+  const closeMenu = () => {
+    header.classList.remove('menu-open');
+    toggle.classList.remove('active');
+    toggle.setAttribute('aria-expanded', 'false');
+    document.body.classList.remove('hidden');
+  };
+
+  toggle.addEventListener('click', () => {
+    if (!isMobile()) return;
+    header.classList.contains('menu-open') ? closeMenu() : openMenu();
+  });
+
+  toggle.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' || e.key === ' ') {
+      e.preventDefault();
+      toggle.click();
+    }
+  });
+
+  links.forEach((link) => link.addEventListener('click', closeMenu));
+
+  document.addEventListener('click', (e) => {
+    if (!header.classList.contains('menu-open')) return;
+    if (!e.target.closest('.headerNav') && !e.target.closest('.headerBR') && !e.target.closest('.hamburger')) {
+      closeMenu();
+    }
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && header.classList.contains('menu-open')) {
+      closeMenu();
+    }
+  });
+
+  window.addEventListener('resize', () => {
+    if (!isMobile() && header.classList.contains('menu-open')) {
+      closeMenu();
+    }
+  });
+});

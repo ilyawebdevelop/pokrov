@@ -8,11 +8,35 @@
 .d-block {
   display: block;
 }
-
+.d-none {
+  display: none;
+}
 .flex-column {
   flex-direction: column;
 }
-
+.flex-row {
+  flex-direction: row;
+}
+.flex-lg-row {
+  @media(min-width: 992px){
+    flex-direction: row;
+  }
+}
+.flex-lg-column {
+  @media(min-width: 992px){
+    flex-direction: column;
+  }
+}
+.d-lg-block {
+  @media(min-width: 992px){
+    display: block;
+  }
+}
+.d-lg-none {
+  @media(min-width: 992px){
+    display: none;
+  }
+}
 .grid {
   display: grid;
   grid-template-columns: repeat(12, 1fr);
@@ -29,6 +53,14 @@
 
 .gap-10 {
   gap: 10px;
+  &.gap-xxl-6 {
+    @media(max-width: 1199px){
+      gap: 6px;
+    }
+  }
+}
+.gap-24 {
+  gap: 24px;
 }
 .gap-20 {
   gap: 20px;
@@ -114,6 +146,9 @@
 .mt-150 {
   margin-top: 150px;
 }
+.align-start {
+  align-items: flex-start;
+}
 .align-center {
   align-items: center;
 }
@@ -121,7 +156,16 @@
 .align-end {
   align-items: flex-end;
 }
-
+.align-lg-start {
+  @media(min-width: 992px){
+    align-items: flex-start;
+  }
+}
+.align-xl-end {
+  @media(min-width: 1200px){
+   align-items: flex-end; 
+  }
+}
 .relative {
   position: relative;
 }

@@ -80,3 +80,13 @@ a.hover-green {
     margin-left: 5px;
   }
 }
+.fz-xxl-16 {
+  @media(max-width: 1400px){
+    font-size: 16px;
+  }
+}
+.fz-lg-14{
+  @media(max-width: 991px){
+    font-size: 14px;
+  }
+}
