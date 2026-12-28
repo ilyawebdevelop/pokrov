@@ -20,10 +20,21 @@ document.querySelectorAll('.portfolio-slider').forEach(n => {
     spaceBetween: 24,
     speed: 600,
     autoplay: false,
+    watchOverflow: false,
     navigation: {
       nextEl: n.closest('.swiperW')?.querySelector('.navArrowNext'),
       prevEl: n.closest('.swiperW')?.querySelector('.navArrowPrev'),
     },
+    breakpoints: {
+      320: {
+        slidesPerView: 'auto',
+        spaceBetween: 12,
+      },
+      992: {
+        slidesPerView: 2,
+        spaceBetween: 24,
+      }
+    }
   });
 });
 
@@ -38,6 +49,20 @@ document.querySelectorAll('.reviewsSlider').forEach(n => {
       nextEl: n.closest('.swiperW')?.querySelector('.navArrowNext'),
       prevEl: n.closest('.swiperW')?.querySelector('.navArrowPrev'),
     },
+    breakpoints: {
+      320: {
+        slidesPerView: 'auto',
+        spaceBetween: 12,
+      },
+      576: {
+        slidesPerView: 2,
+        spaceBetween: 12,
+      },
+      992: {
+        slidesPerView: 3,
+        spaceBetween: 24,
+      }
+    }
   });
 });
 
@@ -48,6 +73,14 @@ document.querySelectorAll('.galSlider').forEach(n => {
     spaceBetween: 0,
     speed: 600,
     autoplay: true,
+    breakpoints: {
+      320: {      
+        spaceBetween: 10,
+      },
+      1200: {  
+        spaceBetween: 0,
+      }
+    }
   });
 });
 
@@ -62,6 +95,20 @@ document.querySelectorAll('.thinkSlider').forEach(n => {
       nextEl: n.closest('.swiperW')?.querySelector('.navArrowNext'),
       prevEl: n.closest('.swiperW')?.querySelector('.navArrowPrev'),
     },
+    breakpoints: {
+      320: {
+        slidesPerView: 'auto',
+        spaceBetween: 12,
+      },
+      768: {
+        slidesPerView: 2,
+        spaceBetween: 12,
+      },
+      992: {
+        slidesPerView: 3,
+        spaceBetween: 24,
+      }
+    }
   });
 });
 
@@ -76,6 +123,18 @@ document.querySelectorAll('.docSlider').forEach(n => {
       nextEl: n.closest('.swiperW')?.querySelector('.navArrowNext'),
       prevEl: n.closest('.swiperW')?.querySelector('.navArrowPrev'),
     },
+    breakpoints: {
+      320: {
+        slidesPerView: 'auto',
+        spaceBetween: 12,
+      },
+      576: {
+        spaceBetween: 12,
+      },
+      992: {
+        spaceBetween: 24,
+      }
+    }
   });
 });
 

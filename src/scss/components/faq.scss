@@ -6,6 +6,14 @@
   &Image {
     margin-bottom: 24px;
   }
+
+  .col-lg-6 {
+    &:nth-child(1) {
+      @media(max-width: 991px) {
+        order: 2;
+      }
+    }
+  }
 }
 
 .faqPersTitle {
@@ -48,12 +56,21 @@
   padding-bottom: 20px;
   position: relative;
 
+  @media(max-width: 991px) {
+    border-bottom: 1px solid #e0e0e0;
+  }
+
   &:first-child {
     border-top: 1px solid #f5f5f5;
+
+    @media(max-width: 991px) {
+      border-top: 1px solid #e0e0e0;
+
+    }
   }
 
   @media(max-width: 991px) {
-    padding-top: 16px;
+    padding-top: 20px;
     padding-bottom: 20px;
   }
 
@@ -70,12 +87,13 @@
   transition: color .2s linear;
 
   @media(max-width: 991px) {
-    padding-left: 16px;
+    padding-left: 0;
     align-items: flex-start;
     column-gap: 12px;
-    font-size: 14px;
+    font-size: 20px;
     line-height: 140%;
-    padding-right: 60px;
+    padding-right: 40px;
+    position: relative;
   }
 
 
@@ -88,7 +106,7 @@
     content: '';
     width: 14px;
     height: 14px;
-    background: #fff url('@img/icons/plus.svg') no-repeat center center / 14px;
+    background: transparent url('@img/icons/plus.svg') no-repeat center center / 14px;
     flex-shrink: 0;
     border-radius: 50%;
     position: absolute;
@@ -100,8 +118,9 @@
       background-size: 14px !important;
       width: 34px;
       height: 34px;
-      top: 11px;
-      right: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      right: 0;
     }
   }
 
@@ -122,10 +141,9 @@
   color: rgba(6, 6, 6, 0.7);
 
   @media(max-width: 991px) {
-    font-size: 12px;
+    font-size: 16px;
     line-height: 140%;
-    padding-left: 55px;
-    padding-right: 60px;
+    padding-top: 10px;
   }
 }
 

@@ -11,11 +11,7 @@
 
       &:not(:first-child) {
         padding-top: 25px;
-      }
-
-      .fz-24 {
-        span {}
-      }
+      }   
     }
 
     .map {
@@ -30,4 +26,89 @@
 .contactsReq {
   padding: 40px 32px 40px;
   background-color: #fff;
+}
+
+// Адаптив contacts
+@media (max-width: 1199px) {
+  .mapBlock {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 991px) {
+  .contacts {    
+
+    .articleTitle.h1 {
+      font-size: 32px;
+      line-height: 130%;
+
+      &.mb-30 {
+        margin-bottom: 24px;
+      }
+    }
+  }
+
+  .mapBlock {
+    grid-template-columns: 1fr;
+    padding: 28px 20px 20px;
+
+    &Content {
+      padding: 0;
+
+      >svg {
+        display: none;
+      }
+    }
+
+    &Item {
+      &:not(:last-child) {
+        padding-bottom: 15px;
+      }
+
+      &:not(:first-child) {
+        padding-top: 15px;
+      }
+   
+    }
+
+    .map {
+      margin-top: 20px;
+
+      iframe {
+        height: 400px;
+      }
+    }
+  }
+
+  .contactsReq {
+    padding: 22px 24px 20px;
+
+    .fz-24 {
+      &.mb-35 {
+        margin-bottom: 12px;
+      }
+    }
+  }
+}
+
+@media (max-width: 575px) {
+  .contacts {
+    .container {
+      padding: 0 16px;
+    }
+
+    .mapBlock {
+      &.mb-24 {
+        margin-bottom: 12px;
+      }
+
+      &.mb-24:has(+ .contactsReq) {
+        margin-bottom: 24px;
+      }
+
+      .map iframe {
+        height: 240px;
+      }
+    }
+  }
 }

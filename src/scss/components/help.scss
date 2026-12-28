@@ -129,11 +129,6 @@
     .mb-150 {
       margin-bottom: 80px;
     }
-
-    .h2.h2--lg {
-      font-size: 40px;
-      line-height: 130%;
-    }
   }
 
   .helpFooter {
@@ -183,12 +178,7 @@
     }
 
     .mb-85 {
-      margin-bottom: 32px;
-    }
-
-    .h2.h2--lg {
-      font-size: 32px;
-      line-height: 130%;
+      margin-bottom: 30px;
     }
   }
 
@@ -205,7 +195,14 @@
       order: 1;
     }
 
-    >.sectImage {
+    >picture {
+      order: 2;
+      display: block;
+      width: 100%;
+    }
+
+    >.sectImage,
+    >picture>.sectImage {
       order: 2;
       position: static;
       width: 100%;
@@ -223,8 +220,6 @@
     }
 
     .h2 {
-      font-size: 32px;
-      line-height: 130%;
       margin-bottom: 20px;
     }
 
@@ -309,5 +304,58 @@
         bottom: 82vw;
       }
     }
+  }
+}
+
+.bankrot-help {
+  @media(max-width: 991px) {
+    overflow: hidden;
+    display: flex;
+    flex-direction: column-reverse;
+    background: #7b7b7b;
+    padding-bottom: 0;
+  }
+
+  .container {
+    &::before {
+      @media(max-width: 991px) {
+        content: '';
+        display: block;
+        position: absolute;
+        width: 1400px;
+        left: -400px;
+        height: 100px;
+        bottom: -96px;
+        background: linear-gradient(180deg, rgba(123, 123, 123, 0) 0%, #7b7b7b 80%);
+        transform: rotate(180deg);
+      }
+      @media(max-width: 575px){
+        height: 50px;
+        bottom: -49px;
+      }
+    }
+  }
+
+  .sectImage {
+    @media(max-width: 991px) {
+      position: unset;
+    }
+  }
+
+  &.help--linear {
+    &::after {
+      @media(max-width: 991px) {
+        display: none;
+      }
+    }
+
+  }
+}
+.helpCountWrap {
+  border-left: 4px solid rgba($color: #fff, $alpha: .25);
+  padding-left: 30px;
+  @media(max-width: 991px){
+    padding-left: 16px;
+    border-left: 4px solid #fff;
   }
 }

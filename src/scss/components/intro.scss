@@ -61,9 +61,11 @@
       line-height: 140%;
       margin-bottom: 225px;
       margin-right: 15px;
-      @media(max-width: 1500px){
+
+      @media(max-width: 1500px) {
         margin-bottom: 150px;
       }
+
       @media(max-width: 1400px) {
         font-size: 16px;
         max-width: 250px;
@@ -101,11 +103,40 @@
     min-height: 80vh;
     border-bottom: 4px solid #fff;
 
+    @media(max-width: 575px) {
+      background-color: #fff;
+    }
+
+    .sectImageSm {
+      @media(max-width: 575px) {
+        width: 100%;
+        margin-top: -60px;
+      }
+    }
+
+    .button {
+      @media(max-width: 991px) {
+        height: 64px;
+      }
+    }
+
     .intro-title {
       font-size: 64px;
       line-height: 130%;
       max-width: 670px;
       margin-bottom: 24px;
+
+      @media(max-width: 991px) {
+        max-width: 415px;
+      }
+
+      @media(max-width: 767px) {
+        max-width: 305px;
+      }
+
+      @media(max-width: 575px) {
+        max-width: 100%;
+      }
     }
   }
 
@@ -121,6 +152,7 @@
       bottom: 0;
       left: 0;
     }
+
   }
 
   &-title {
@@ -158,23 +190,57 @@
 .intro-bankrot-descr {
   max-width: 510px;
   margin-bottom: 55px;
+
+  @media(max-width: 991px) {
+    max-width: 320px;
+    margin-bottom: 25px;
+  }
+
+  @media(max-width: 767px) {
+    max-width: 230px;
+  }
+
+  @media(max-width: 575px) {
+    max-width: 100%;
+  }
 }
 
 .about-stat-grid {
   position: relative;
   top: -360px;
   margin-bottom: -360px;
+
+  @media(max-width: 1199px) {
+    margin-bottom: 0;
+    top: 0;
+  }
 }
 
 .about-stat {
   &-descr {
     max-width: 310px;
   }
+
+  @media(max-width: 1199px) {
+    padding-bottom: 100px;
+  }
+  @media(max-width: 991px){
+    padding-bottom: 64px;
+  }
+  .sect-name--gray {
+    @media(max-width: 991px){
+      color: rgba(255, 255, 255, 0.4);
+    }
+  }
 }
 
 .about-stat-cards {
   margin-bottom: -50px;
   z-index: 2;
+
+  @media(max-width: 1199px) {
+    margin-bottom: 0;
+  }
 }
 
 // Адаптив intro
@@ -235,6 +301,7 @@
 
     &-title {
       font-size: 34px;
+      line-height: 115%;
     }
 
     &-bankrot {
@@ -242,13 +309,15 @@
       min-height: auto;
 
       .intro-title {
-        font-size: 36px;
+        font-size: 34px;
+        line-height: 115%;
       }
     }
 
     &-about {
       min-height: auto;
     }
+
   }
 
   .intro-main {
@@ -303,5 +372,31 @@
       font-size: 17px;
       line-height: 145%;
     }
+  }
+
+  .intro-bankrot {
+    padding-top: 100px;
+    padding-bottom: 0;
+
+    .container {
+      &::before {
+        content: "";
+        position: absolute;
+        width: 100%;
+        left: 0;
+        height: 100px;
+        bottom: -40px;
+        background: linear-gradient(360deg, rgba(255, 255, 255, 0) 0%, #fff 100%);
+      }
+
+      .button {
+        position: relative;
+        z-index: 1;
+      }
+    }
+  }
+
+  .intro-about {
+    min-height: 70vw;
   }
 }

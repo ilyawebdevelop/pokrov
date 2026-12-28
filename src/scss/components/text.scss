@@ -1,7 +1,14 @@
 .text--white {
   color: #fff;
+  &.text--white-lg-70 {
+    @media(max-width: 991px){
+      color: rgba(255, 255, 255, 0.7);
+    }
+  }
 }
-
+.text-center {
+  text-align: center;
+}
 a.text--white:hover {
   color: rgba($color: #fff, $alpha: .7);
 }
@@ -60,11 +67,27 @@ a.hover-green {
 .fz-22 {
   font-size: 22px;
   line-height: 140%;
+
+  @media(max-width: 1199px) {
+    font-size: 20px;
+  }
+
+  @media(max-width: 991px) {
+    font-size: 16px;
+  }
 }
 
 .fz-24 {
   font-size: 24px;
   line-height: 140%;
+
+  @media(max-width: 1199px) {
+    font-size: 20px;
+  }
+
+  @media(max-width: 991px) {
+    font-size: 18px;
+  }
 }
 
 .fz-32 {
@@ -85,8 +108,28 @@ a.hover-green {
     font-size: 16px;
   }
 }
+.fz-lg-16 {
+  @media(max-width: 991px){
+    font-size: 16px;
+  }
+}
 .fz-lg-14{
   @media(max-width: 991px){
     font-size: 14px;
+  }
+}
+.fz-lg-22 {
+  @media(max-width: 991px){
+    font-size: 22px;
+  }
+}
+.fz-lg-20 {
+  @media(max-width: 991px){
+    font-size: 20px;
+  }
+}
+.fz-lg-64 {
+  @media(max-width: 991px){
+    font-size: 64px;
   }
 }

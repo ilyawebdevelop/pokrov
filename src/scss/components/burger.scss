@@ -10,7 +10,7 @@
   cursor: pointer;
   position: relative;
   // transition: background 0.2s linear;  
-  display: flex;
+  display: none;
   &:hover {
     div {
       background-color: #fff;
@@ -18,6 +18,9 @@
     .meat {
       width: 100%;
     }
+  }
+  @media(max-width: 991px){
+    display: flex;
   }
 }
 

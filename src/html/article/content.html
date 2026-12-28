@@ -1,4 +1,4 @@
-<section class="sect-p bg--gray sect-page">
+<section class="sect-p bg--gray bg-lg-white sect-page overflow-hidden">
   <div class="container">
     <h1 class="articleTitle h1 fz-40 mb-15">
       Последствия банкротства: кредиты, ограничения, работа, выезд за границу
@@ -67,7 +67,7 @@
 
         <div class="article-advice">
           <div class="article-advice-body">
-            <svg class="article-advice-icon" fill="#060606">
+            <svg class="article-advice-icon d-none d-lg-block" fill="#060606">
               <use xlink:href="img/icons/icons.svg#snow"></use>
             </svg>
             <div class="article-advice-label">Совет эксперта</div>
@@ -82,8 +82,11 @@
           </div>
           <div class="article-advice-expert">
             <img src="@img/admin/team/image-1.jpg" alt="Емцева Юлия" class="article-advice-photo">
-            <div class="article-advice-author">Емцева Юлия</div>
-            <div class="article-advice-work">Арбитражный управляющий</div>
+            <div class="d-flex flex-column">
+              <div class="article-advice-author">Емцева Юлия</div>
+              <div class="article-advice-work">Арбитражный управляющий</div>
+            </div>
+
           </div>
         </div>
 
@@ -103,8 +106,8 @@
 
       <div class="col-12 col-lg-4">
         <aside class="article-sidebar">
-          <div class="article-sidebar-title">Читать также</div>
-          <div class="article-sidebar-list">
+          <div class="article-sidebar-title relative">Читать также</div>
+          <div class="article-sidebar-list relative">
             <article class="newsCard">
               <a href="#" class="newsCard-image">
                 <img src="@img/admin/news/image-1.jpg" alt="image">

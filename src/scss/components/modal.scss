@@ -2,6 +2,7 @@
 .modal {
   display: none;
   color: var(--main-color);
+  width: 700px;
   &-header {
     padding: 45px;
     padding-bottom: 25px;
@@ -16,9 +17,8 @@
   &-title {
     font-size: 23px;
   }
-  .btn-close {
-    background: none;
-    opacity: 1;
+  .f-button.is-close-btn {
+right: 0;
   }
 }
 

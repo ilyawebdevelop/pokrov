@@ -35,6 +35,10 @@
     line-height: 140%;
     font-weight: 600;
     color: #333;
+    overflow: hidden;
+    -webkit-line-clamp: 3;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
 
     a {
       display: block;
@@ -50,17 +54,30 @@
     line-height: 140%;
     font-weight: 500;
     color: rgba(6, 6, 6, .7);
+
+    @media(max-width: 991px) {
+      font-size: 16px;
+    }
   }
 }
 
 @include high-tablet {
   .newsCard {
     &-content {
-      padding: 24px;
+      padding: 20px;
     }
 
     &-title {
-      margin-bottom: 28px;
+      margin-bottom: 12px;
+    }
+  }
+}
+
+@include small-tablet {
+  .newsCard {
+
+    &-title {
+      font-size: 17px;
     }
   }
 }
@@ -68,12 +85,12 @@
 @include mobile {
   .newsCard {
     &-content {
-      padding: 20px 16px;
+      padding: 20px 20px;
     }
 
     &-title {
-      margin-bottom: 20px;
-      font-size: 18px;
+      margin-bottom: 12px;
+      font-size: 20px;
     }
 
     &-date {
@@ -99,6 +116,11 @@
   font-size: 14px;
   line-height: normal;
   color: #fff;
+
+  @media(max-width: 991px) {
+    top: 16px;
+    left: 16px;
+  }
 }
 
 // Article page
@@ -108,6 +130,10 @@
   line-height: 140%;
   font-weight: 500;
   color: rgba(6, 6, 6, .7);
+
+  @media(max-width: 991px) {
+    margin-bottom: 24px;
+  }
 }
 
 .article-image {
@@ -116,6 +142,10 @@
   aspect-ratio: 951 / 673;
   object-fit: cover;
   margin-bottom: 30px;
+
+  @media(max-width: 991px) {
+    margin-bottom: 24px;
+  }
 }
 
 .article-content {
@@ -186,6 +216,13 @@
   background-color: #fff;
   border-left: 4px solid var(--green);
 
+  @media(max-width: 991px) {
+    background: #f5f5f5;
+    margin-top: 24px;
+    margin-bottom: 24px;
+    gap: 16px;
+  }
+
   &-body {
     display: flex;
     flex-direction: column;
@@ -198,6 +235,10 @@
     font-weight: 500;
     font-size: 24px;
     line-height: 110%;
+
+    @media(max-width: 991px) {
+      margin-bottom: 16px;
+    }
   }
 
   &-text {
@@ -215,6 +256,12 @@
     flex-direction: column;
     flex-shrink: 0;
     width: 207px;
+    column-gap: 12px;
+
+    @media(max-width: 991px) {
+      flex-direction: row;
+      align-items: center;
+    }
   }
 
   &-photo {
@@ -224,6 +271,12 @@
     object-fit: cover;
     object-position: top;
     margin-bottom: 24px;
+
+    @media(max-width: 991px) {
+      width: 72px;
+      height: 72px;
+      margin-bottom: 0;
+    }
   }
 
   &-author {
@@ -244,6 +297,25 @@
   display: flex;
   flex-direction: column;
   gap: 14px;
+
+  @media(max-width: 991px) {
+    position: relative;
+    background: #f5f5f5;
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+
+  &::before {
+    @media(max-width: 991px) {
+      content: '';
+      position: absolute;
+      left: -300px;
+      top: 0;
+      width: 300vw;
+      height: 100%;
+      background: #f5f5f5;
+    }
+  }
 
   &-title {
     font-family: var(--font-family);
@@ -274,7 +346,7 @@
   }
 
   .article-sidebar {
-    margin-top: 24px;
+    margin-top: 0;
 
     &-title {
       font-size: 26px;
@@ -285,13 +357,13 @@
 @include small-tablet {
   .article-sidebar {
     &-title {
-      font-size: 22px;
+      font-size: 32px;
     }
   }
 
   .article-advice {
     flex-direction: column;
-    padding: 20px 16px;
+    padding: 20px 24px;
 
     &-expert {
       width: 100%;
@@ -308,6 +380,7 @@
   height: 24px;
   margin-bottom: 28px;
 }
-.article-left{
+
+.article-left {
   padding-top: 10px;
 }

@@ -6,6 +6,10 @@
   padding-bottom: 90px;
   overflow: hidden;
 
+  @media(max-width: 991px) {
+    min-height: unset;
+  }
+
   .sectImage {
     object-position: top center;
   }
@@ -13,6 +17,31 @@
   .container {
     position: relative;
     z-index: 1;
+
+    &::before {
+      @media(max-width: 575px) {
+        content: '';
+        position: absolute;
+        width: 100%;
+        left: 0;
+        height: 100px;
+        bottom: -40px;
+        background: linear-gradient(360deg, rgba(139, 139, 139, 0) 0%, #8b8b8b 100%);
+
+      }
+    }
+  }
+
+  .sectImageSm {
+    @media(max-width: 575px) {
+      width: 100%;
+      margin-top: -60px;
+    }
+  }
+  .button {
+    @media(max-width: 991px){
+      height: 64px;
+    }
   }
 }
 
@@ -23,9 +52,23 @@
   row-gap: 150px;
   min-height: calc(100vh - 320px);
 
+  @media(max-width: 1400px) {
+    row-gap: 100px;
+    min-height: calc(100vh - 390px);
+  }
+
+  @media(max-width: 575px) {
+    position: relative;
+    z-index: 1;
+  }
+
   &-title {
     max-width: 780px;
     margin-bottom: 28px;
+
+    @media(max-width: 1199px) {
+      max-width: 500px;
+    }
   }
 
   &-tags {
@@ -33,6 +76,16 @@
     flex-wrap: wrap;
     gap: 12px;
     max-width: 690px;
+
+    @media(max-width: 991px) {
+      flex-direction: column;
+      width: fit-content;
+      display: none;
+    }
+
+    @media(max-width: 767px) {
+      display: none;
+    }
 
     li {
       display: flex;
@@ -55,8 +108,12 @@
     color: #fff;
     font-size: 24px;
     line-height: 140%;
-    font-weight: 500;  
+    font-weight: 500;
     margin-bottom: 50px;
+
+    @media(max-width: 991px) {
+      max-width: 400px;
+    }
   }
 
   &-actions {
@@ -112,14 +169,14 @@
 
 @include high-tablet {
   .intro-vacancies {
-    min-height: 640px;
+    min-height: unset;
     padding-top: 160px;
-    padding-bottom: 50px;
+    padding-bottom: 70px;
   }
 
   .vac-intro {
     min-height: 0;
-    row-gap: 60px;
+    row-gap: 0px;
 
     &-title {
       font-size: 36px;
@@ -144,6 +201,10 @@
 }
 
 @include small-tablet {
+  .vac-intro-title {
+    max-width: 370px;
+  }
+
   .vac-intro-actions {
     flex-direction: column;
     align-items: stretch;
@@ -159,12 +220,23 @@
 @include mobile {
   .intro-vacancies {
     min-height: auto;
+    padding-bottom: 0;
+    padding-top: 100px;
+  }
+
+  .vac-intro {
+    row-gap: 0;
+  }
+
+  .vac-intro-actions {
+    max-width: 100%;
   }
 
   .vac-intro-title {
     font-size: 28px;
   }
 }
+
 // Vacancies list
 .vac-content {
   padding-top: 260px;
@@ -193,6 +265,10 @@
     width: 24px;
     height: 24px;
     margin-bottom: 45px;
+
+    @media(max-width: 991px) {
+      display: none;
+    }
   }
 
   &-title {
@@ -208,6 +284,10 @@
     font-weight: 500;
     color: rgba(6, 6, 6, .7);
 
+    @media(max-width: 991px) {
+      font-size: 16px;
+    }
+
     strong {
       color: var(--black);
       font-weight: 600;
@@ -221,6 +301,16 @@
     gap: 16px;
     margin-top: auto;
     padding-top: 50px;
+
+    @media(max-width: 1199px) {
+      flex-direction: column;
+      align-items: flex-start;
+      padding-top: 16px;
+    }
+
+    @media(max-width: 575px) {
+      row-gap: 50px;
+    }
   }
 
   &-exp {
@@ -237,22 +327,18 @@
 
 @include high-tablet {
   .vac-content {
-    padding-top: 230px;
+    padding-top: 65px;
   }
 
   .vac-card {
     min-height: 0;
     padding: 24px;
-
-    &-icon {
-      margin-bottom: 24px;
-    }
   }
 }
 
 @include small-tablet {
   .vac-content {
-    padding-top: 200px;
+    padding-top: 65px;
 
     &-title br {
       display: none;
